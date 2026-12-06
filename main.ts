@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "$45,200 — Bitcoin bounced 8% off Saturday's $40,833 washout low, forced sellers are flushed and RSI printed 15, so the bounce has room to reclaim $45,000 before sellers reload.";
+const LINE = "$45,200 — Bitcoin bounced 8% off Saturday's $40,833 washout low with RSI at 15 and forced sellers flushed, so the dead-cat bounce has room to reclaim $45,000 before sellers reload.";
 const MAX_CHARS = 280;
 
 const text = LINE.trim();
